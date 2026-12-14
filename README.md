@@ -65,7 +65,7 @@ Taking the block size proportional to $L$ gives cost at most $C_K L^{1+2/K}$ for
 
 Please cite the accompanying preprint for this result.
 
-> André Röhrig (2026). *The sharp logarithmic exponent in Popa’s commutator problem*. Preprint with Lean 4 supplement, version 1.0.0.
+> André Röhrig (2026). *The sharp logarithmic exponent in Popa’s commutator problem*. Preprint with Lean 4 supplement, version 1.0.0. [doi.org/10.5281/zenodo.25203280](https://doi.org/10.5281/zenodo.25203280)
 
 The [citation file](CITATION.cff) identifies the paper as the preferred citation. The preprint and its TeX source carry CC BY 4.0. The files in this Lean project carry Apache-2.0.
 

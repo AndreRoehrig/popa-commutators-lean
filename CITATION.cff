@@ -28,3 +28,5 @@ preferred-citation:
   version: "1.0.0"
   notes: "Preprint with a Lean 4 supplement."
   license: CC-BY-4.0
+  doi: "10.5281/zenodo.25203280"
+  url: "https://doi.org/10.5281/zenodo.25203280"
