@@ -28,6 +28,29 @@ classification:
   msc2020: ["47B47", "47A30"]
 
 sources:
+  - title: "The sharp logarithmic exponent in Popa’s commutator problem"
+    authors:
+      - name: "André Röhrig"
+        orcid: "0009-0003-0553-6680"
+    id: "https://doi.org/10.5281/zenodo.25203280"
+    type: paper
+    location: "Zenodo preprint, version 1.0.0, 14 December 2026. Theorem 1, Lemmas 2–3 and Sections 6–7."
+    license: CC-BY-4.0
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      My 13 December note gives the exponent for error at most ε. This
+      preprint develops the same construction for Popa’s prescribed error
+      and presents all six results formalized here. Theorem 1, equation (2),
+      gives Popa.exponent. Lemma 2 and the feasibility argument in the proof
+      of Theorem 1 give Popa.equal_costs. The same feasibility argument and
+      Lemma 3 give Popa.feasible_and_lower. The uniform witnesses in Section 6
+      give Popa.uniform_witnesses and its inverse-power consequence
+      Popa.inverse_powers. Equation (15) gives Popa.near_one. Section 7
+      lists these six statements and explains the coefficient recurrence
+      used in Lean in place of the truncated exponential. The accompanying
+      Popa-Lean.zip contains the same Lean sources as this submission,
+      including the extension to arbitrary Hilbert-space universes.
   - title: "The exponent for commutators close to the identity is one"
     authors:
       - name: "André Röhrig"
@@ -134,12 +157,12 @@ review:
 alignment:
   namespace: Popa
   statements:
-    - {source: "Sharp exponent for the prescribed error", lean: Popa.exponent, module: Solution, status: proved}
-    - {source: "Uniform logarithmic power estimates", lean: Popa.uniform_witnesses, module: Solution, status: proved}
-    - {source: "Remark 2.9(1), including the inverse-square test", lean: Popa.inverse_powers, module: Solution, status: proved}
-    - {source: "Exact error and tolerance equivalence", lean: Popa.equal_costs, module: Solution, status: proved}
-    - {source: "Feasibility and Popa’s lower bound", lean: Popa.feasible_and_lower, module: Solution, status: proved}
-    - {source: "Two-sided estimates as the error tends to one", lean: Popa.near_one, module: Solution, status: proved}
+    - {source: "Zenodo preprint v1.0.0, Theorem 1, equation (2), prescribed-error limit", lean: Popa.exponent, module: Solution, status: proved}
+    - {source: "Zenodo preprint v1.0.0, Section 6, Uniform witnesses, p. 7", lean: Popa.uniform_witnesses, module: Solution, status: proved}
+    - {source: "Zenodo preprint v1.0.0, Section 6, inverse-power consequence on p. 7 for Popa’s Remark 2.9(1)", lean: Popa.inverse_powers, module: Solution, status: proved}
+    - {source: "Zenodo preprint v1.0.0, Theorem 1 and Lemma 2, equality of infima", lean: Popa.equal_costs, module: Solution, status: proved}
+    - {source: "Zenodo preprint v1.0.0, Theorem 1 and Lemma 3, feasibility and Popa’s lower bound", lean: Popa.feasible_and_lower, module: Solution, status: proved}
+    - {source: "Zenodo preprint v1.0.0, Section 6, equation (15), bounds near one", lean: Popa.near_one, module: Solution, status: proved}
 
 acknowledgements: >-
   I thank Jacob (@Jac0xb) for the reusable formalization and Will Kirschenman
