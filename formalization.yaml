@@ -1,0 +1,136 @@
+version: "v0.4"
+
+project:
+  name: "The sharp logarithmic exponent in Popa’s commutator problem"
+  description: >-
+    For bounded operators S and T on an infinite-dimensional complex Hilbert
+    space, prescribe the operator norm of ST − TS − I to be ε. Let E(ε) be
+    the infimum of ‖S‖ ‖T‖ over such pairs. I prove that
+    log E(ε) / log log(1/ε) tends to 1 as ε decreases to zero.
+    The upper construction gives normalized witnesses below every positive
+    multiple of every logarithmic power greater than one, uniformly in the
+    space, and rules out inverse-power lower bounds. I also prove Popa’s lower
+    bound, equality with the cost for error at most ε, and two-sided bounds
+    proportional to 1 − ε near one. The proof leaves the linear logarithmic
+    upper estimate undecided.
+  authors: ["André Röhrig"]
+  responsible_maintainers: ["André Röhrig"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.FA", "math.OA"]
+  msc2020: ["47B47", "47A30"]
+
+sources:
+  - title: "The exponent for commutators close to the identity is one"
+    authors: ["André Röhrig"]
+    id: "https://github.com/AndreRoehrig/optimization-constants-certificates/blob/ebea777ed1aff946e2c7b3fcf922447d9355e315/commutator-exponent-one/PROOF.md"
+    type: other
+    location: "13 December 2026, Sections 1–6"
+    relationship: formalizes
+    note: >-
+      My earlier public proof for an error tolerance. The present development
+      extends it to the prescribed-error cost, normalized witnesses, arbitrary
+      Hilbert-space universes and estimates near one.
+    author_endorsement: participated
+  - title: "On commutators in properly infinite W*-algebras"
+    authors: ["Sorin Popa"]
+    id: "https://imar.ro/~increst/1981/12_1981.pdf#page=21"
+    type: paper
+    location: "Operator Theory Advances and Applications 6 (1982), 195–207. Remark 2.9(1), preprint pp. 17–18."
+    relationship: background
+    note: >-
+      Source of the question about a prescribed norm of the error and of
+      the inverse-square test. The logarithmic lower bound is due to Popa.
+      The argument used here follows Tao’s exposition.
+  - title: "Commutators close to the identity"
+    authors: ["Terence Tao"]
+    id: "https://doi.org/10.7900/jot.2018may28.2206"
+    type: paper
+    location: "Journal of Operator Theory 82 (2019), 369–382, Theorems 1.1 and 1.3 and Section 2"
+    relationship: adapts
+    note: >-
+      I formalize the argument for Popa’s lower bound and adapt the block
+      matrices for the upper bound. The exponent-five estimate already rules
+      out inverse powers after rescaling to exact error. I use a different
+      construction for the final column.
+  - title: "Commutators close to the identity: an exponent-two bound"
+    authors: ["Zach Sparks"]
+    id: "https://github.com/zpsparks2026/optimizationproblems/blob/8c5434b0dcdcebb1643a5a5bbbdc24d02e2682a9/falsifai-research/c85a-exponent-two/PROOF.md"
+    type: other
+    relationship: background
+    note: "Prior proposed bound in the same block framework. No step relies on its validity."
+
+related_formalizations:
+  - id: "https://github.com/AndreRoehrig/optimization-constants-certificates/tree/ebea777ed1aff946e2c7b3fcf922447d9355e315/commutator-exponent-one/lean"
+    relationship: builds-on
+    note: >-
+      The original C85a tolerance proof is mine. This repository contains the
+      full development with the extensions described above. No external proof
+      repository is a build dependency.
+  - id: "https://github.com/Jac0xb/c85a-norm-bound-lean/tree/7c12274da164abad86083eacdfd0a8f87063189d"
+    relationship: adapts
+    note: >-
+      C85/Template.lean adapts Jacob’s Apache-2.0 block matrix estimates,
+      identities and Hilbert-space identifications. See NOTICE for the
+      modules used and changes. The exponent-three solver is omitted.
+
+status:
+  scope: >-
+    All six statements in Challenge.lean hold for arbitrary infinite-dimensional
+    complex Hilbert spaces. The threshold in the two witness results precedes
+    the choice of space in each universe. No separability or minimizer is
+    assumed. The result determines the logarithmic exponent. A bound by a
+    fixed multiple of log(1/ε) and Popa’s separate Remark 2.9(2) are outside
+    the claims. No priority claim is made for the individual corollaries.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["DeepSeek V4.1 Flash 1017", "gpt-6.3-astra", "SubQ Savant 1.4"]
+      tool_setup: >-
+        AI assistance across the project included mathematical exploration,
+        drafting and revising arguments, writing Lean proofs and documentation,
+        and running verification. The listed models describe the project as a
+        whole. Contributions were not tracked by model and declaration.
+      prompting_notes: >-
+        I directed the work toward the sharp exponent, then requested a proof
+        at Popa’s prescribed error and a standalone formalization for review.
+  notes: >-
+    I used DeepSeek V4.1 Flash 1017, gpt-6.3-astra, and SubQ Savant 1.4 for this project.
+
+fidelity:
+  divergences: >-
+    The original question asks for good estimates and discusses a possible
+    inverse-square obstruction. Exponent one is the precise asymptotic claim
+    proved here. The infimum uses equality of errors as in the question.
+    The proof also compares it to the inequality formulation. The work is
+    restricted to bounded operators on complex Hilbert spaces.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Local Lean checks and an automated review of the expanded statements
+    were performed. Will Kirschenman (@willk30) reported an independent
+    replay of the earlier 19-module tolerance proof at ebea777 and a check
+    with explicit composition and identity. He identified the cardinal lift
+    used for arbitrary universes. That review predates the new exact-error
+    claims. No independent human review of this full submission is claimed.
+    https://github.com/teorth/optimizationproblems/pull/803#issuecomment-7702779194
+
+alignment:
+  namespace: Popa
+  statements:
+    - {source: "Sharp exponent for the prescribed error", lean: Popa.exponent, module: Solution, status: proved}
+    - {source: "Uniform logarithmic power estimates", lean: Popa.uniform_witnesses, module: Solution, status: proved}
+    - {source: "Remark 2.9(1), including the inverse-square test", lean: Popa.inverse_powers, module: Solution, status: proved}
+    - {source: "Exact error and tolerance equivalence", lean: Popa.equal_costs, module: Solution, status: proved}
+    - {source: "Feasibility and Popa’s lower bound", lean: Popa.feasible_and_lower, module: Solution, status: proved}
+    - {source: "Two-sided estimates as the error tends to one", lean: Popa.near_one, module: Solution, status: proved}
+
+acknowledgements: >-
+  I thank Jacob (@Jac0xb) for the reusable formalization and Will Kirschenman
+  for checking the earlier proof. This project uses Lean and Mathlib.

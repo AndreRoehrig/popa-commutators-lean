@@ -1,0 +1,12 @@
+The sharp logarithmic exponent in Popa's commutator problem
+André Röhrig, 2026
+
+C85/Template.lean incorporates and adapts material from Jacob (@Jac0xb),
+c85a-norm-bound-lean, released under the Apache License, Version 2.0.
+https://github.com/Jac0xb/c85a-norm-bound-lean/tree/7c12274da164abad86083eacdfd0a8f87063189d
+
+This project combines portions of Basic, IncidenceBound, MatrixTemplate,
+MatrixCollapse and HilbertCuntz. It retains block identities, bounds and
+Hilbert-space identifications, omits the earlier nonlinear solver and its
+rescaling, and updates the imports and proof terms for Lean 4.36.0.
+The complete license appears in LICENSE.

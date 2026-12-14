@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Popa.exponent",
+    "Popa.uniform_witnesses",
+    "Popa.inverse_powers",
+    "Popa.equal_costs",
+    "Popa.feasible_and_lower",
+    "Popa.near_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
