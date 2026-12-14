@@ -1,0 +1,6 @@
+'Popa.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Popa.uniform_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Popa.inverse_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Popa.equal_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Popa.feasible_and_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Popa.near_one' depends on axioms: [propext, Classical.choice, Quot.sound]

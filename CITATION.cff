@@ -1,0 +1,30 @@
+cff-version: "1.2.0"
+type: software
+title: "Lean formalization of the sharp logarithmic exponent in Popa’s commutator problem"
+message: "Please cite André Röhrig’s preprint listed below for the mathematical result. This Lean project is its supplementary material."
+version: "1.0.0"
+authors:
+  - family-names: "Röhrig"
+    given-names: "André"
+    orcid: "https://orcid.org/0009-0003-0553-6680"
+license: Apache-2.0
+abstract: >-
+  Six Lean statements and proofs about the cost of approximating the identity
+  by a commutator at prescribed operator-norm error. The logarithmic exponent
+  of that cost is one on every infinite-dimensional complex Hilbert space.
+keywords:
+  - "Operator theory"
+  - "Commutators"
+  - "Hilbert spaces"
+  - "Lean"
+preferred-citation:
+  type: unpublished
+  title: "The sharp logarithmic exponent in Popa’s commutator problem"
+  authors:
+    - family-names: "Röhrig"
+      given-names: "André"
+      orcid: "https://orcid.org/0009-0003-0553-6680"
+  year: 2026
+  version: "1.0.0"
+  notes: "Preprint with a Lean 4 supplement."
+  license: CC-BY-4.0

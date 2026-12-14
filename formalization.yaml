@@ -13,8 +13,14 @@ project:
     bound, equality with the cost for error at most ε, and two-sided bounds
     proportional to 1 − ε near one. The proof leaves the linear logarithmic
     upper estimate undecided.
-  authors: ["André Röhrig"]
-  responsible_maintainers: ["André Röhrig"]
+  authors:
+    - name: "André Röhrig"
+      github: AndreRoehrig
+      orcid: "0009-0003-0553-6680"
+  responsible_maintainers:
+    - name: "André Röhrig"
+      github: AndreRoehrig
+      orcid: "0009-0003-0553-6680"
   license: "Apache-2.0"
 
 classification:
@@ -23,7 +29,9 @@ classification:
 
 sources:
   - title: "The exponent for commutators close to the identity is one"
-    authors: ["André Röhrig"]
+    authors:
+      - name: "André Röhrig"
+        orcid: "0009-0003-0553-6680"
     id: "https://github.com/AndreRoehrig/optimization-constants-certificates/blob/ebea777ed1aff946e2c7b3fcf922447d9355e315/commutator-exponent-one/PROOF.md"
     type: other
     location: "13 December 2026, Sections 1–6"
@@ -113,8 +121,10 @@ fidelity:
 review:
   status: "agent-reviewed"
   notes: >-
-    Local Lean checks and an automated review of the expanded statements
-    were performed. Will Kirschenman (@willk30) reported an independent
+    All six claims were compared locally in Lean 4.36.0 using separate
+    Challenge and Solution exports and six kernels. The logs and axiom
+    reports are in verification/. The expanded statements were also
+    reviewed by an AI agent. Will Kirschenman (@willk30) reported an independent
     replay of the earlier 19-module tolerance proof at ebea777 and a check
     with explicit composition and identity. He identified the cardinal lift
     used for arbitrary universes. That review predates the new exact-error

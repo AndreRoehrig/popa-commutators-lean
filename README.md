@@ -1,6 +1,6 @@
 # The sharp logarithmic exponent in Popa’s commutator problem
 
-[André Röhrig](https://github.com/AndreRoehrig) · [Theorem statements](Challenge.lean) · [Proofs](Solution.lean) · [Sources and attribution](formalization.yaml)
+[André Röhrig](https://github.com/AndreRoehrig) · [ORCID 0009-0003-0553-6680](https://orcid.org/0009-0003-0553-6680) · [Theorem statements](Challenge.lean) · [Proofs](Solution.lean) · [Sources and attribution](formalization.yaml)
 
 How small can the product of the norms of two bounded operators be if their commutator misses the identity by **exactly** a given amount? This is the first question in [Sorin Popa’s Remark 2.9, pp. 17–18 of the preprint](https://imar.ro/~increst/1981/12_1981.pdf#page=21).
 
@@ -61,6 +61,14 @@ For a fixed positive integer $K$, the upper construction matches diagonal coeffi
 
 Taking the block size proportional to $L$ gives cost at most $C_K L^{1+2/K}$ for small errors. [Limit.lean](C85/Limit.lean) takes the limit at fixed $K$ before using arbitrarily large $K$. [Popa.lean](C85/Popa.lean) chooses $2/K\lt\delta$ to absorb any fixed multiplicative constant. The construction supplies feasibility at every tolerance by first taking a smaller error.
 
+## Citation
+
+Please cite the accompanying preprint for this result.
+
+> André Röhrig (2026). *The sharp logarithmic exponent in Popa’s commutator problem*. Preprint with Lean 4 supplement, version 1.0.0.
+
+The [citation file](CITATION.cff) identifies the paper as the preferred citation. The preprint and its TeX source carry CC BY 4.0. The files in this Lean project carry Apache-2.0.
+
 ## Reproduction and provenance
 
 Lean 4.36.0 and the exact Mathlib revision are pinned in [lean-toolchain](lean-toolchain) and [lake-manifest.json](lake-manifest.json). With elan, Git and Bubblewrap on Linux, run the following from the root of a fresh checkout.
@@ -72,6 +80,8 @@ lake comparator --paranoid --config=comparator.json
 ```
 
 Only the six statements in Challenge have deliberate placeholders, as required for comparison. Solution has no dependency on Challenge. The [configuration](comparator.json) permits only `propext`, `Quot.sound` and `Classical.choice`. The proof uses no numerical oracle. The repository contains the substantive proof development.
+
+In the local run, the shared Mathlib cache lay outside the sandbox’s project directory. I built both modules locally and ran the sandboxed comparator on separate exports of all six claims, the allowed axioms and the toolchain’s built-in targets. See the [build output](verification/build.txt), [comparison and export hashes](verification/comparator.txt) and [axiom reports](verification/axioms.txt). These are local checks. The warning about each statement placeholder is expected.
 
 [Jacob’s exponent-three project](https://github.com/Jac0xb/c85a-norm-bound-lean/tree/7c12274da164abad86083eacdfd0a8f87063189d) supplied the block and Hilbert-space infrastructure adapted in [Template.lean](C85/Template.lean). [Will Kirschenman](https://github.com/teorth/optimizationproblems/pull/803#issuecomment-7702779194) independently replayed the earlier tolerance proof and pointed out the universe lift. His report covers that earlier version. The [metadata](formalization.yaml) records the scope of review and the AI-assisted proof and verification process.
 
